@@ -1,0 +1,1 @@
+Liebe Podcasterin, du hast dich erfolgreich bei podcasterinnen.org registriert. Um dir ein aussagekräftiges Profil anzulegen musst du dich erneut auf der [https://podcasterinnen.org/](Webseite) einloggen und kannst dann sofort loslegen. 
